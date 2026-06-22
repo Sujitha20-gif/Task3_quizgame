@@ -1,0 +1,29 @@
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.quiz-container{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    width:400px;
+    text-align:center;
+}
+
+.option{
+    display:block;
+    width:100%;
+    margin:10px 0;
+    padding:10px;
+    cursor:pointer;
+}
+
+#next-btn{
+    padding:10px 20px;
+    margin-top:10px;
+}
